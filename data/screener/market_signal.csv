@@ -1,4 +1,4 @@
 ﻿asof,index_code,close,change_pct,above_ma50,above_ma200,ma200_rising,distribution_days,stall_days,signal,advice,top20_avg_change
-20261205,US500,7297.06982421875,-1.47,False,False,True,9,0건,방어,25% 이상 현금 확보,0.64
-20261205,IXIC,24186.779296875,-2.37,False,False,True,8,0건,방어,25% 이상 현금 확보,0.64
-20261205,DJI,50760.80078125,-0.77,False,False,True,8,"20261110,20261112,20261130",방어,25% 이상 현금 확보,0.64
+20261208,US500,7222.5400390625,-1.02,False,False,True,9,0건,방어,25% 이상 현금 확보,0.24
+20261208,IXIC,23826.0390625,-1.49,False,False,True,8,0건,방어,25% 이상 현금 확보,0.24
+20261208,DJI,50420.609375,-0.67,False,False,True,7,"20261110,20261112,20261130",방어,25% 이상 현금 확보,0.24
