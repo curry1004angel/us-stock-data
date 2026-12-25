@@ -1,4 +1,4 @@
 ﻿asof,index_code,close,change_pct,above_ma50,above_ma200,ma200_rising,distribution_days,stall_days,signal,advice,top20_avg_change
-20261224,US500,7378.43994140625,0.82,False,False,True,7,0건,방어,25% 이상 현금 확보,3.82
-20261224,IXIC,25028.962890625,1.14,True,False,True,6,0건,방어,25% 이상 현금 확보,3.82
-20261224,DJI,50106.4609375,0.65,False,False,True,5,20261130,방어,25% 이상 현금 확보,3.82
+20261225,US500,7430.93017578125,0.71,True,True,True,6,0건,방어,25% 이상 현금 확보,0.48
+20261225,IXIC,25187.150390625,0.63,True,False,True,6,0건,방어,25% 이상 현금 확보,0.48
+20261225,DJI,50539.1484375,0.86,False,False,True,5,20261130,방어,25% 이상 현금 확보,0.48
