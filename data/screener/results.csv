@@ -5025,7 +5025,7 @@
 20261231,RCAT,Red Cat Holdings Inc,NASDAQ,2.22,8520400.0,2.99,6.84,8.13,1.56,18.78,42.3,88.2,7.0,False,False,False,False,False,True,False,False,False,1,False,1 형성중
 20261231,RENX,RenX Enterprises Corp,NASDAQ,4.0,51700.0,5.57,9.37,10.4,3.66,42.0,9.3,90.5,7.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,SION,Sionna Therapeutics  Inc.,NASDAQ,2.83,449200.0,3.24,16.9,22.7,2.68,54.97,5.6,94.9,7.0,False,False,False,False,False,False,False,False,False,0,False,1 형성중
-20261231,SOS,Sos Ltd,NYSE,2.91,6800.0,3.57,11.85,14.37,2.55,41.6,14.3,93.0,7.0,False,False,False,False,False,False,False,False,False,0,False,베이스 없음
+20261231,SOS,Sos Ltd,NYSE,2.91,6763.0,3.57,11.85,14.37,2.55,41.6,14.3,93.0,7.0,False,False,False,False,False,False,False,False,False,0,False,베이스 없음
 20261231,SOWG,Sow Good Inc,NASDAQ,0.92,21500.0,1.75,2.5,2.8,0.75,15.9,22.7,94.2,7.0,False,False,False,False,False,False,False,False,False,0,False,베이스 없음
 20261231,SRFM,Surf Air Mobility Inc.,NYSE,0.33,12241600.0,0.52,0.75,0.86,0.26,3.5,27.4,90.6,7.0,False,False,False,False,False,True,False,False,False,1,False,Stage2 아님
 20261231,TENX,Tenax Therapeutics Inc,NASDAQ,1.035,1288400.0,1.4,5.58,7.57,0.94,19.4,10.0,94.7,7.0,False,False,False,False,False,False,False,False,False,0,False,베이스 없음
@@ -5237,7 +5237,7 @@
 20261231,POWB,PowerBank Corp,NASDAQ,1.04,27100.0,2.13,7.68,9.0,1.0,41.6,4.0,97.5,3.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,PSIG,PS International Group Ltd.,NASDAQ,0.36,183100.0,2.65,3.5,4.26,0.19,12.0,93.5,97.0,3.0,False,False,False,False,False,True,False,False,False,1,False,1 형성중
 20261231,SCLX,Scilex Holding Co,NASDAQ,0.554,191300.0,1.28,4.34,4.38,0.5,10.43,10.8,94.7,3.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
-20261231,SCNI,Scinai Immunotherapeutics Ltd ADR,NASDAQ,0.99,15600.0,1.62,6.97,11.07,0.96,44.8,3.1,97.8,3.0,False,False,False,False,False,False,False,False,False,0,False,베이스 없음
+20261231,SCNI,Scinai Immunotherapeutics Ltd ADR,NASDAQ,0.99,15643.0,1.62,6.97,11.07,0.96,44.8,3.1,97.8,3.0,False,False,False,False,False,False,False,False,False,0,False,베이스 없음
 20261231,SEGG,Sports Entertainment Gaming Global Corp,NASDAQ,1.86,97200.0,5.15,19.85,25.93,1.44,195.3,28.7,99.0,3.0,False,False,False,False,False,True,False,False,False,1,False,베이스 없음
 20261231,SMX,SMX (Security Matters) PLC,NASDAQ,11.87,178800.0,15.2,100.95,572.82,6.76,105913.52,75.6,100.0,3.0,False,False,False,False,False,True,False,False,False,1,False,Stage2 아님
 20261231,SOBR,Sobr Safe Inc,NASDAQ,0.012,84200.0,0.03,0.38,0.51,0.0,2.63,300.0,99.5,3.0,False,False,False,False,False,True,False,False,False,1,False,Stage2 아님
@@ -5282,7 +5282,7 @@
 20261231,SLBT,SL Science Holding Ltd,NASDAQ,3.2,19300.0,12.96,53.59,79.67,3.02,290.0,6.0,98.9,2.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,SLTE,Slate Medicines  Inc.,NASDAQ,7.64,294100.0,87.91,104.61,132.72,7.01,360.9,9.0,97.9,2.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,SMTK,SmartKem Inc,NASDAQ,0.93,25500.0,1.27,26.13,36.56,0.8,337.5,15.5,99.7,2.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
-20261231,SNTI,Senti Biosciences Holdings Inc,NASDAQ,1.48,185300.0,3.1,13.2,17.76,0.81,39.6,82.7,96.3,2.0,False,False,False,False,False,True,False,False,False,1,False,베이스 없음
+20261231,SNTI,Senti Biosciences Holdings Inc,NASDAQ,1.48,185255.0,3.1,13.2,17.76,0.81,39.6,82.7,96.3,2.0,False,False,False,False,False,True,False,False,False,1,False,베이스 없음
 20261231,SXTP,60 Degrees Pharmaceuticals Inc,NASDAQ,0.563,64300.0,3.51,7.09,8.23,0.51,60.34,10.0,99.1,2.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,TSGB,Treasure Global Inc,NASDAQ,4.41,13800.0,4.37,47.94,60.35,2.55,226.8,72.7,98.1,2.0,False,False,False,False,False,True,False,False,True,2,False,Stage2 아님
 20261231,TWG,Top Wealth Group Holding Ltd,NASDAQ,1.49,29500.0,2.38,92.15,154.77,1.2,818.0,24.2,99.8,2.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
@@ -5331,7 +5331,7 @@
 20261231,TRUG,TruGolf Holdings Inc,NASDAQ,0.455,225000.0,1.92,30.39,60.69,0.38,547.0,20.7,99.9,1.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,VCIG,VCI Global Ltd,NASDAQ,1.63,55900.0,3.28,281.24,301.56,1.4,18468.0,16.4,100.0,1.0,False,False,False,False,False,False,False,False,False,0,False,Stage2 아님
 20261231,VESI,Vesicor Therapeutics Holdings  Inc.,NASDAQ,0.37,22300.0,2.91,8.76,9.5,0.37,23.0,0.0,98.4,1.0,False,False,False,False,False,False,False,False,False,0,False,자료 부족
-20261231,YFOR,YYForce Inc.,NASDAQ,0.984,16700.0,3.14,59.16,465.88,0.66,18300.0,50.0,100.0,1.0,False,False,False,False,False,True,False,False,False,1,False,베이스 없음
+20261231,YFOR,YYForce Inc.,NASDAQ,0.9839,16100.0,3.14,59.16,465.88,0.66,18300.0,50.0,100.0,1.0,False,False,False,False,False,True,False,False,False,1,False,베이스 없음
 20261231,AXG,Solowin Holdings Ltd.,NASDAQ,0.061,28360800.0,2.13,314.51,417.77,0.05,950.0,15.1,100.0,0.0,False,False,False,False,False,False,False,False,False,0,False,1 형성중
 20261231,CDT,CDT Equity Inc,NASDAQ,0.312,3153900.0,46.39,87200.17,494478.13,0.28,15900000.0,10.6,100.0,0.0,False,False,False,False,False,False,False,False,False,0,False,자료 부족
 20261231,FCHL,Fitness Champs Holdings Ltd,NASDAQ,0.861,478000.0,66.79,171.75,1565.86,0.5,27630.0,70.5,100.0,0.0,False,False,False,False,False,True,False,False,False,1,False,Stage2 아님
